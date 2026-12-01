@@ -1,0 +1,1150 @@
+{
+  "schema": 1,
+  "version": 2,
+  "base_url": "https://raw.githubusercontent.com/crazyhappygame/crazyhappygame.github.io/master/apps/cross_promotion/puzzle_jigsaw2/Images/",
+  "default_category": "christmas",
+  "categories": [
+    {
+      "id": "christmas",
+      "title": "Christmas",
+      "bundled": true,
+      "picture_count": 8
+    },
+    {
+      "id": "nature",
+      "title": "Nature",
+      "bundled": false,
+      "picture_count": 8
+    },
+    {
+      "id": "animals",
+      "title": "Animals",
+      "bundled": false,
+      "picture_count": 8
+    },
+    {
+      "id": "travel",
+      "title": "Travel",
+      "bundled": false,
+      "picture_count": 8
+    },
+    {
+      "id": "flowers",
+      "title": "Flowers",
+      "bundled": false,
+      "picture_count": 8
+    },
+    {
+      "id": "cozy",
+      "title": "Cozy Moments",
+      "bundled": false,
+      "picture_count": 8
+    }
+  ],
+  "pictures": [
+    {
+      "id": "christmas-snowy-christmas-market",
+      "title": "Snowy Christmas Market",
+      "category": "Christmas",
+      "category_id": "christmas",
+      "style": "illustration",
+      "batch": 1,
+      "file": "christmas/snowy-christmas-market.jpg",
+      "thumbnail": "christmas/snowy-christmas-market-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 986398,
+        "sha256": "c24eb5fbda1fe3ea7271c427902805056de234726e2f1f479e4a654042759f4a"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 69667,
+        "sha256": "a3b41ff2a00f011e824dae5cc625785e90949423c2a19785ef7253d15d0eb64b"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "christmas-fireside-christmas",
+      "title": "Fireside Christmas",
+      "category": "Christmas",
+      "category_id": "christmas",
+      "style": "photo",
+      "batch": 1,
+      "file": "christmas/fireside-christmas.jpg",
+      "thumbnail": "christmas/fireside-christmas-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 852362,
+        "sha256": "d6ec5e8aa381f3ce2461a4cabc254d8d6803450c353d12d9c0404c8dea0bb68a"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 58011,
+        "sha256": "c5e55b45a2ec2e1818f5add243feac99fa34a28bd21666013456fd5e6cc1081f"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "christmas-gingerbread-village",
+      "title": "Gingerbread Village",
+      "category": "Christmas",
+      "category_id": "christmas",
+      "style": "illustration",
+      "batch": 1,
+      "file": "christmas/gingerbread-village.jpg",
+      "thumbnail": "christmas/gingerbread-village-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 928661,
+        "sha256": "8ed9e5ee438b51add4b11de789f0e29cfb0cb747d4237a71030951b6bafb851a"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 76996,
+        "sha256": "15223e6a222f7029a49816da1853898463635e7dd6d2be83d2c5fa8fdc80da06"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "christmas-christmas-workshop",
+      "title": "Christmas Wrapping Table",
+      "category": "Christmas",
+      "category_id": "christmas",
+      "style": "photo",
+      "batch": 1,
+      "file": "christmas/christmas-workshop.jpg",
+      "thumbnail": "christmas/christmas-workshop-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 824359,
+        "sha256": "d065e7c7b6df1a38a00ebcb9aedf91c3648629aa11f5a3d446b56fe2eefe879f"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 58262,
+        "sha256": "7f81e2aeb5e3bff703f7fecdaba035355efa34b8be36bb5e43eab83f92255634"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "christmas-winter-wreath-door",
+      "title": "Winter Wreath Door",
+      "category": "Christmas",
+      "category_id": "christmas",
+      "style": "photo",
+      "batch": 2,
+      "file": "christmas/winter-wreath-door.jpg",
+      "thumbnail": "christmas/winter-wreath-door-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 774609,
+        "sha256": "798c6fe8d751f3823c356c13e778e7912d6614e919d6ee3b79724af4af4e61d3"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 46821,
+        "sha256": "779722d87bfcd24631c7abb7dd05ef87ab251635d0e77d7d0fb11b2312588a0d"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "christmas-christmas-cookie-baking",
+      "title": "Christmas Cookie Baking",
+      "category": "Christmas",
+      "category_id": "christmas",
+      "style": "photo",
+      "batch": 2,
+      "file": "christmas/christmas-cookie-baking.jpg",
+      "thumbnail": "christmas/christmas-cookie-baking-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 759365,
+        "sha256": "20cfcfeba105d5f1f2413be6a54bcf9db436890d40490d1a73273a898500bb66"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 47267,
+        "sha256": "ad9a58b5db656ad39ceb90702d6ef2717633b42682bc27dd8c8d5c3a4d1a39d7"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "christmas-glass-christmas-ornaments",
+      "title": "Glass Christmas Ornaments",
+      "category": "Christmas",
+      "category_id": "christmas",
+      "style": "photo",
+      "batch": 2,
+      "file": "christmas/glass-christmas-ornaments.jpg",
+      "thumbnail": "christmas/glass-christmas-ornaments-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 638871,
+        "sha256": "f3864c85494480e45ba48f1bc5e24731eb1a2b5811ef156f8f6794c5387efac1"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 47304,
+        "sha256": "2346546eba786d569a83cb0a9a24041d9fb6ce3f0fb83a7db58e1cabe96aaa2d"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "christmas-christmas-window-seat",
+      "title": "Christmas Window Seat",
+      "category": "Christmas",
+      "category_id": "christmas",
+      "style": "photo",
+      "batch": 2,
+      "file": "christmas/christmas-window-seat.jpg",
+      "thumbnail": "christmas/christmas-window-seat-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 698950,
+        "sha256": "4c20a68e03a5e53f5adcb281592a5ddfb2a0a4cd83613df4302fc599a7ffd7f0"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 44796,
+        "sha256": "79cb381ba1ca858c4d29cdbd737eadd165e0b7d1427cd7a1b3d260a88088f7ce"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "nature-alpine-lake",
+      "title": "Alpine Reflections",
+      "category": "Nature",
+      "category_id": "nature",
+      "style": "photo",
+      "batch": 1,
+      "file": "nature/alpine-lake.jpg",
+      "thumbnail": "nature/alpine-lake-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 968596,
+        "sha256": "7e57ea0d317b5475201afeff64179caf9e51888ebe7f09458d0cee7c22af8e4f"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 65132,
+        "sha256": "4f6544178539d773450cab6b04f54c9ff4bf068725a624bb85564d92fd64007b"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "nature-woodland-stream",
+      "title": "Woodland Stream",
+      "category": "Nature",
+      "category_id": "nature",
+      "style": "illustration",
+      "batch": 1,
+      "file": "nature/woodland-stream.jpg",
+      "thumbnail": "nature/woodland-stream-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1031421,
+        "sha256": "d3c5f4dc6eb28b93773569f13e9e779e33995af310086d7563ea667025614666"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 72739,
+        "sha256": "2a1bf12cc42a07a4e09ab1b7c9711c5b1e6edfe25d6bb78681ed6f0c6431d7ab"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "nature-coastal-garden",
+      "title": "Coastal Garden",
+      "category": "Nature",
+      "category_id": "nature",
+      "style": "photo",
+      "batch": 1,
+      "file": "nature/coastal-garden.jpg",
+      "thumbnail": "nature/coastal-garden-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 935199,
+        "sha256": "8933922adab228a24dc459a985fb98c45598d5a2e41f3ae04b2974cc63d5618f"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 64118,
+        "sha256": "3aea2c3e88404f3d2f338cd3c29d89d6408c7d213678b4abf6e09a09d0fd887a"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "nature-waterfall-valley",
+      "title": "Waterfall Valley",
+      "category": "Nature",
+      "category_id": "nature",
+      "style": "illustration",
+      "batch": 1,
+      "file": "nature/waterfall-valley.jpg",
+      "thumbnail": "nature/waterfall-valley-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1033962,
+        "sha256": "deb8a9d88e418adaa0ea8c28f7ebb42f83b3828a8e620b4c21666fed5fdbf1d5"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 73891,
+        "sha256": "4278a74c168adab970e65301216705fd5982fe5f552bd48ae57c99d8f9fa19f0"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "nature-fern-forest-path",
+      "title": "Fern Forest Path",
+      "category": "Nature",
+      "category_id": "nature",
+      "style": "photo",
+      "batch": 2,
+      "file": "nature/fern-forest-path.jpg",
+      "thumbnail": "nature/fern-forest-path-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 931704,
+        "sha256": "58aad8e2fb42fd3778fa4a9b704bce964715c913e88c011db5b5bc707bb7d9b0"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 58821,
+        "sha256": "bb5a5782be50d84179daf646ecfefb9a2d223e19434fc187f68c2fd20332bf71"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "nature-autumn-country-lane",
+      "title": "Autumn Country Lane",
+      "category": "Nature",
+      "category_id": "nature",
+      "style": "photo",
+      "batch": 2,
+      "file": "nature/autumn-country-lane.jpg",
+      "thumbnail": "nature/autumn-country-lane-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 900232,
+        "sha256": "ff5bacfe3e990b1fa82e091b232a6819fb71e267c0e3cb6dbbd3d0209d75e6d2"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 53572,
+        "sha256": "9665db30a69b3e8564f80a56fc3584e04c12ef93e82e955ffffa7b13d499eed7"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "nature-tidal-rock-pools",
+      "title": "Tidal Rock Pools",
+      "category": "Nature",
+      "category_id": "nature",
+      "style": "photo",
+      "batch": 2,
+      "file": "nature/tidal-rock-pools.jpg",
+      "thumbnail": "nature/tidal-rock-pools-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 796878,
+        "sha256": "78fa041c30374bd448bac02e5278fa8e28ab8a69627f4f0a13b981339791f160"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 49194,
+        "sha256": "3b563502b9616a079b4ba09942060a6e52ef768651e554d6b97db8197430be38"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "nature-terraced-tea-hills",
+      "title": "Terraced Tea Hills",
+      "category": "Nature",
+      "category_id": "nature",
+      "style": "photo",
+      "batch": 2,
+      "file": "nature/terraced-tea-hills.jpg",
+      "thumbnail": "nature/terraced-tea-hills-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 845007,
+        "sha256": "63dc3c2ffbf076229f2aded0aa5100f59d184fbe6261cbe2d31cf6a4aa7f5f72"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 52997,
+        "sha256": "55cfd32853f06abbd15048f3350227a9ca2f4405314700edd01501b69a15787c"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "animals-garden-kittens",
+      "title": "Garden Kittens",
+      "category": "Animals",
+      "category_id": "animals",
+      "style": "photo",
+      "batch": 1,
+      "file": "animals/garden-kittens.jpg",
+      "thumbnail": "animals/garden-kittens-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 837196,
+        "sha256": "ed8ec1e2a8cba1ca14d19d796a08ba32060db05b303dae6e9351b0febda1c69a"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 61097,
+        "sha256": "8c4b5997ecb183aa5be3d920e22e502c96001f1c2998a4759e828332387d545a"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "animals-woodland-friends",
+      "title": "Woodland Friends",
+      "category": "Animals",
+      "category_id": "animals",
+      "style": "illustration",
+      "batch": 1,
+      "file": "animals/woodland-friends.jpg",
+      "thumbnail": "animals/woodland-friends-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 933697,
+        "sha256": "94fb7dade68a5e372cc7579e4405e246c7ee5ba8fbd34315d887afe9e57d7a2b"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 69998,
+        "sha256": "2a46d849c7594607c9a30a217a308fd48346347902fdfc6ea3ee6bffbbdfa2b2"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "animals-puffin-cliffs",
+      "title": "Puffin Cliffs",
+      "category": "Animals",
+      "category_id": "animals",
+      "style": "photo",
+      "batch": 1,
+      "file": "animals/puffin-cliffs.jpg",
+      "thumbnail": "animals/puffin-cliffs-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 816854,
+        "sha256": "bcab5cbc46c96519fed72e3ecbffc219cfc367942b5d3fc54ee24394161b0ee4"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 62412,
+        "sha256": "3a8dc00cbf95fc198167f958e100105baafab1fbbc66118a3ff64fce870f07e8"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "animals-coral-reef",
+      "title": "Coral Reef",
+      "category": "Animals",
+      "category_id": "animals",
+      "style": "illustration",
+      "batch": 1,
+      "file": "animals/coral-reef.jpg",
+      "thumbnail": "animals/coral-reef-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 969118,
+        "sha256": "6584ec74a787b1acf44894372b5cfb6248eb42da758d1326fcfb086deee69e8b"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 75943,
+        "sha256": "aa879a94852777058b5bee70147046f4510d79723ece3e3211efa0d55b3784c3"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "animals-retriever-garden",
+      "title": "Retriever in the Garden",
+      "category": "Animals",
+      "category_id": "animals",
+      "style": "photo",
+      "batch": 2,
+      "file": "animals/retriever-garden.jpg",
+      "thumbnail": "animals/retriever-garden-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 616854,
+        "sha256": "d29e79f63c8dab4463fb9febbe5397bbd9625129d91372eee85f7807a86cb8c3"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 45914,
+        "sha256": "8fc8822436d123fa8c925626e77d5862f861ece7bfaa8d90135e4e5814776a29"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "animals-ponies-meadow",
+      "title": "Ponies in the Meadow",
+      "category": "Animals",
+      "category_id": "animals",
+      "style": "photo",
+      "batch": 2,
+      "file": "animals/ponies-meadow.jpg",
+      "thumbnail": "animals/ponies-meadow-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 731088,
+        "sha256": "a5b4cbc0bd79fbc115e32de4ed66774486bcd8254bd0458f486311709bf543e5"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 50536,
+        "sha256": "daa2d0001586f5a59951730b45c5b7fd2e66ad9575bbff2f31cd3ff68edef763"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "animals-kingfisher-riverbank",
+      "title": "Kingfisher by the River",
+      "category": "Animals",
+      "category_id": "animals",
+      "style": "photo",
+      "batch": 2,
+      "file": "animals/kingfisher-riverbank.jpg",
+      "thumbnail": "animals/kingfisher-riverbank-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 768871,
+        "sha256": "48efd19b6287a1be4bef3140d3a38f69f764cefab45797255cc58c7375c18091"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 58199,
+        "sha256": "1b08962de38ec9fa834f98d926d5d33621893670396fe8c3e7421e383d04fbe5"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "animals-mallards-pond",
+      "title": "Mallards at the Pond",
+      "category": "Animals",
+      "category_id": "animals",
+      "style": "photo",
+      "batch": 2,
+      "file": "animals/mallards-pond.jpg",
+      "thumbnail": "animals/mallards-pond-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 699238,
+        "sha256": "4eafb196d037dfdf4c0f280a5bbc4dbd777675d1a30fb6ec59ad5ce424cd2377"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 50769,
+        "sha256": "19adf03dfd7ef88aae008e541e8c90cee46f808d4de73d1cc277828148d348aa"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "travel-canal-morning",
+      "title": "Canal Morning",
+      "category": "Travel",
+      "category_id": "travel",
+      "style": "photo",
+      "batch": 1,
+      "file": "travel/canal-morning.jpg",
+      "thumbnail": "travel/canal-morning-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 881444,
+        "sha256": "687bf030c93aeb5dcc35626e19ba1d78c886835c99877fca821dc4f688cb0d1f"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 60929,
+        "sha256": "ef602aaa5069c0e1d050014dae72fa096bd5880e74512eec8f04ca1d01c2aac2"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "travel-hilltop-village",
+      "title": "Hilltop Village",
+      "category": "Travel",
+      "category_id": "travel",
+      "style": "illustration",
+      "batch": 1,
+      "file": "travel/hilltop-village.jpg",
+      "thumbnail": "travel/hilltop-village-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1036400,
+        "sha256": "7c769f090c6298ba0d6b881e31f3461ffb11d0afba789c19453d039db64621d3"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 74724,
+        "sha256": "90dfe559ed5678e7e50472c7060b28dadd3bcae7585d503cdfd5be7e27dd3543"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "travel-mountain-railway",
+      "title": "Mountain Railway",
+      "category": "Travel",
+      "category_id": "travel",
+      "style": "photo",
+      "batch": 1,
+      "file": "travel/mountain-railway.jpg",
+      "thumbnail": "travel/mountain-railway-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 908511,
+        "sha256": "3174d22d0782c8955c3340f14218a4280bd8f467448f843d2e659864dae53a74"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 59670,
+        "sha256": "0d5b4e7c2217f537fdfa4d230286ce35e117554ca3dadaa6d1ca517ff6b35527"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "travel-harbor-evening",
+      "title": "Harbor Evening",
+      "category": "Travel",
+      "category_id": "travel",
+      "style": "illustration",
+      "batch": 1,
+      "file": "travel/harbor-evening.jpg",
+      "thumbnail": "travel/harbor-evening-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1004002,
+        "sha256": "f4297426d6f58de918f8670083653441330d1b1918cbbee7424a7aa06de41ffc"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 70194,
+        "sha256": "a317c56780541618583397838f47ba9437b1cc730f5e5acec0fcb902bb2352d8"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "travel-old-town-courtyard",
+      "title": "Old Town Courtyard",
+      "category": "Travel",
+      "category_id": "travel",
+      "style": "photo",
+      "batch": 2,
+      "file": "travel/old-town-courtyard.jpg",
+      "thumbnail": "travel/old-town-courtyard-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 768585,
+        "sha256": "acfc516e52fdb00e732c26a4031721358d94bfcd2ff2567894d71d3f124a21cf"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 47437,
+        "sha256": "79c41db5df6cf12cbd79584a93e83d003f0b2900a1fe81682a1dfb88f173e4c8"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "travel-colorful-island-houses",
+      "title": "Colorful Island Houses",
+      "category": "Travel",
+      "category_id": "travel",
+      "style": "photo",
+      "batch": 2,
+      "file": "travel/colorful-island-houses.jpg",
+      "thumbnail": "travel/colorful-island-houses-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 663214,
+        "sha256": "5beeb4c88f95e2eef9fefbc1dc96b38a64cdbeca1dce2adba2bf898b8cb156ff"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 46265,
+        "sha256": "22267538a5e8b194889763696f0c0660c82d71a9b48578f2430c48760f2c7402"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "travel-mountain-stone-bridge",
+      "title": "Mountain Stone Bridge",
+      "category": "Travel",
+      "category_id": "travel",
+      "style": "photo",
+      "batch": 2,
+      "file": "travel/mountain-stone-bridge.jpg",
+      "thumbnail": "travel/mountain-stone-bridge-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 766717,
+        "sha256": "2fd7ffa2e527f45a2faa3926038921f1ed711bfa612dad54840f50dc212208fe"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 48654,
+        "sha256": "1d4c191129fc7629571810c9261825610041531fe4f5a061429a2dff81c1626f"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "travel-harbor-boats-photo",
+      "title": "Quiet Harbor Boats",
+      "category": "Travel",
+      "category_id": "travel",
+      "style": "photo",
+      "batch": 2,
+      "file": "travel/harbor-boats-photo.jpg",
+      "thumbnail": "travel/harbor-boats-photo-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 713063,
+        "sha256": "d27e81cb8e2a4088ed12abd6df8fa1afa49c46b71a1342ee4310cd8fdbc3dd6e"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 46076,
+        "sha256": "edb3c28c0c2c44812d045bc96ada279043634024a04dcc24ac029984c45e5259"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "flowers-spring-bouquet",
+      "title": "Spring Bouquet",
+      "category": "Flowers",
+      "category_id": "flowers",
+      "style": "photo",
+      "batch": 1,
+      "file": "flowers/spring-bouquet.jpg",
+      "thumbnail": "flowers/spring-bouquet-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 731080,
+        "sha256": "28732979d57245ef03b8144cbfb190e096205d163b833b92572270ae40d5b2dd"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 56527,
+        "sha256": "68cfa218438627cbc07ebc8009f7d816078acc96d62367772d22385b7f619d3e"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "flowers-wildflower-meadow",
+      "title": "Wildflower Meadow",
+      "category": "Flowers",
+      "category_id": "flowers",
+      "style": "illustration",
+      "batch": 1,
+      "file": "flowers/wildflower-meadow.jpg",
+      "thumbnail": "flowers/wildflower-meadow-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1065467,
+        "sha256": "5885c170a0de4dd1a6b01b144f71a173e01a62b0dcf1c8ae23dcf94e777f8e8c"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 77870,
+        "sha256": "184af7191492fd81bbac2a62e9c6e73a1e70b48c331b376ea1b8c3577880831a"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "flowers-rose-garden",
+      "title": "Rose Garden",
+      "category": "Flowers",
+      "category_id": "flowers",
+      "style": "photo",
+      "batch": 1,
+      "file": "flowers/rose-garden.jpg",
+      "thumbnail": "flowers/rose-garden-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 974675,
+        "sha256": "5d988bd9bc1835f43ab741a582d330348cef02ea16126dc8a53fbaee51ede5f5"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 65182,
+        "sha256": "2da88a0ee965b1fe78cae17212532f10758e56679db44d0657011fa2dc48ffbe"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "flowers-botanical-conservatory",
+      "title": "Botanical Conservatory",
+      "category": "Flowers",
+      "category_id": "flowers",
+      "style": "illustration",
+      "batch": 1,
+      "file": "flowers/botanical-conservatory.jpg",
+      "thumbnail": "flowers/botanical-conservatory-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 1015401,
+        "sha256": "575f493bc148f693fd4d1ee88110ef987319f9f3ffe0d33139d9b39973e19fea"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 71695,
+        "sha256": "051d72e0885a9bedb7863b7da9c87f9707efeaa56186beda8609b12458330537"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "flowers-dahlias-potting-bench",
+      "title": "Dahlias on the Potting Bench",
+      "category": "Flowers",
+      "category_id": "flowers",
+      "style": "photo",
+      "batch": 2,
+      "file": "flowers/dahlias-potting-bench.jpg",
+      "thumbnail": "flowers/dahlias-potting-bench-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 542550,
+        "sha256": "63545c5ccc157b9740cfc5a0fd46dd8d45ebd55a7d65ab7126fc9ea39758c85d"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 43849,
+        "sha256": "92392ceab778b4c5151a8203eb7b4c8a9ddef5a605a9b52daa9c58da3c0f2b9f"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "flowers-hydrangea-garden-path",
+      "title": "Hydrangea Garden Path",
+      "category": "Flowers",
+      "category_id": "flowers",
+      "style": "photo",
+      "batch": 2,
+      "file": "flowers/hydrangea-garden-path.jpg",
+      "thumbnail": "flowers/hydrangea-garden-path-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 809559,
+        "sha256": "4962bb6be1073869c3b34428cc2c4898b9e315fe1f8e5e26b67263a780ef2f62"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 55250,
+        "sha256": "6835541bfc5da38e21a1636596122ca663e3ddfbed3cad932556f26313d6d55e"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "flowers-sunflowers-allotment",
+      "title": "Sunflowers in the Allotment",
+      "category": "Flowers",
+      "category_id": "flowers",
+      "style": "photo",
+      "batch": 2,
+      "file": "flowers/sunflowers-allotment.jpg",
+      "thumbnail": "flowers/sunflowers-allotment-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 810247,
+        "sha256": "c170a0da3f0b469c416a0b67390acbf806915b0db1c62e68a66c779ce7d2365d"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 57561,
+        "sha256": "fb899643b9b76d55a35519a9f4f6ec34351269bd341ae34e17725ea4f83536f2"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "flowers-tulips-rain",
+      "title": "Tulips After Rain",
+      "category": "Flowers",
+      "category_id": "flowers",
+      "style": "photo",
+      "batch": 2,
+      "file": "flowers/tulips-rain.jpg",
+      "thumbnail": "flowers/tulips-rain-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 643002,
+        "sha256": "26544ee7143654191dd5fd64062c6e1acb3aa8b83667da5a5d2a1e79817f7604"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 54089,
+        "sha256": "afe9fa3ec921fc32cb2f9af1fb3942eab7aa9b9ce110be5dffc5ff17ad1aa50a"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "cozy-reading-corner",
+      "title": "Reading Corner",
+      "category": "Cozy Moments",
+      "category_id": "cozy",
+      "style": "photo",
+      "batch": 1,
+      "file": "cozy/reading-corner.jpg",
+      "thumbnail": "cozy/reading-corner-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 776627,
+        "sha256": "2c9f47e266bfb21bd9393f3b9f05cf5eb656d7cbb460f1c1723e3e9d3713a97d"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 53634,
+        "sha256": "8a526f0471eaf582689edd843fae73f479ee73006db41b006402229b8f4bc999"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "cozy-bakery-morning",
+      "title": "Bakery Morning",
+      "category": "Cozy Moments",
+      "category_id": "cozy",
+      "style": "illustration",
+      "batch": 1,
+      "file": "cozy/bakery-morning.jpg",
+      "thumbnail": "cozy/bakery-morning-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 926820,
+        "sha256": "b80c62d6b350860b7bb0295fe918b1b76adc73d935d41e187e65d0117ae0a207"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 60752,
+        "sha256": "61c9d846d667be34c9a0e2f227349797bc96537b77699cc61085a8eb12b66ba1"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "cozy-tea-and-crafts",
+      "title": "Tea and Crafts",
+      "category": "Cozy Moments",
+      "category_id": "cozy",
+      "style": "photo",
+      "batch": 1,
+      "file": "cozy/tea-and-crafts.jpg",
+      "thumbnail": "cozy/tea-and-crafts-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 791793,
+        "sha256": "3632d57a8451eefab92c048a54500bc0b3c086cc067d78982e0ece0dcc81d2ad"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 56512,
+        "sha256": "3449be6912f141f40e4d73d7cd8dc338be4119f590129bcb2d1c08f24355dc47"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "cozy-rainy-bookshop",
+      "title": "Rainy Bookshop",
+      "category": "Cozy Moments",
+      "category_id": "cozy",
+      "style": "illustration",
+      "batch": 1,
+      "file": "cozy/rainy-bookshop.jpg",
+      "thumbnail": "cozy/rainy-bookshop-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 982115,
+        "sha256": "ae4793dcf566b99c64d034d1a5c093dd7f54a5f831a75f17a331b4603841434f"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 69227,
+        "sha256": "9c17e54845faa0d99053cf02ec976e48dadddafb63b01d20b6f1385f39654685"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "cozy-weekend-breakfast",
+      "title": "Weekend Breakfast",
+      "category": "Cozy Moments",
+      "category_id": "cozy",
+      "style": "photo",
+      "batch": 2,
+      "file": "cozy/weekend-breakfast.jpg",
+      "thumbnail": "cozy/weekend-breakfast-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 538707,
+        "sha256": "921418e4e525ef2847e61e088998133465e57529334dae2e26568620cb046549"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 41119,
+        "sha256": "b64ca1d51ba79be2dfd518ab9bc8188ffef1867cf5a148e81419b01b1794f7ad"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "cozy-pottery-studio",
+      "title": "Pottery Studio",
+      "category": "Cozy Moments",
+      "category_id": "cozy",
+      "style": "photo",
+      "batch": 2,
+      "file": "cozy/pottery-studio.jpg",
+      "thumbnail": "cozy/pottery-studio-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 587305,
+        "sha256": "b1e493e650ac3cbc96c2ed06dd41c8a055fb82438eca7044be3286097849a468"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 40950,
+        "sha256": "65f1159f27b1d86a8c59ae38746b8ff001c9f810b19e5995211cf45b89d55b29"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "cozy-rainy-cabin-kitchen",
+      "title": "Rainy Cabin Kitchen",
+      "category": "Cozy Moments",
+      "category_id": "cozy",
+      "style": "photo",
+      "batch": 2,
+      "file": "cozy/rainy-cabin-kitchen.jpg",
+      "thumbnail": "cozy/rainy-cabin-kitchen-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 613449,
+        "sha256": "b225a095110e2377355deb0b481dc0d938fe7769433ece7063faadb259bc54db"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 40312,
+        "sha256": "9f3d34849809ebe727d7003ec5a467ce2710abb7c608ddaf9d57d7a6a7270a1f"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    },
+    {
+      "id": "cozy-knitting-by-window",
+      "title": "Knitting by the Window",
+      "category": "Cozy Moments",
+      "category_id": "cozy",
+      "style": "photo",
+      "batch": 2,
+      "file": "cozy/knitting-by-window.jpg",
+      "thumbnail": "cozy/knitting-by-window-thumb.jpg",
+      "image": {
+        "width": 1024,
+        "height": 1024,
+        "bytes": 715844,
+        "sha256": "4d949df5298a37cd196691c8fce82f4edbac2fd15c8686498d8bc5e562091b8e"
+      },
+      "preview": {
+        "width": 280,
+        "height": 280,
+        "bytes": 45950,
+        "sha256": "9887a27265af029817f0035b1e98e7f93e62dd84d35a3411a3e8d585be4ff752"
+      },
+      "provenance": "AI-generated original scene using the built-in image_gen tool"
+    }
+  ]
+}
